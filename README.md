@@ -1,6 +1,6 @@
 # Epistely research guides
 
-[English](https://epistely.github.io/) · [简体中文](https://epistely.github.io/zh-index.html)
+[English](https://epistely.com/) · [简体中文](https://epistely.com/zh-index.html)
 
 A bilingual guide to 89 research skills in eight categories. Each task links to its original instructions and a way to check the result. The examples use synthetic data.
 
